@@ -1,0 +1,6 @@
+{
+  "name": "SheetRelay",
+  "description": "Conversational entry agent that turns natural language into structured records and logs them directly to Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
